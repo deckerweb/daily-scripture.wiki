@@ -1,15 +1,15 @@
 **Daily Scripture**
 
-[Home](Home.md)
+[Home](Home)
 
 **Deutsch**
 
-- [Anleitung](Deutsch.md)
-- [Häufige Fragen](FAQ-Deutsch.md)
-- [Änderungsverlauf](Changelog-Deutsch.md)
+- [Anleitung](Deutsch)
+- [Häufige Fragen](FAQ-Deutsch)
+- [Änderungsverlauf](Changelog-Deutsch)
 
 **English**
 
-- [User guide](English.md)
-- [FAQ](FAQ-English.md)
-- [Changelog](Changelog-English.md)
+- [User guide](English)
+- [FAQ](FAQ-English)
+- [Changelog](Changelog-English)

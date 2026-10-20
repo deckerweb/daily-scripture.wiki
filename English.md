@@ -1,6 +1,6 @@
 # User guide · Daily Scripture 1.1.0
 
-[Deutsch](Deutsch.md) · [Home](Home.md)
+[Deutsch](Deutsch) · [Home](Home)
 
 Daily Scripture adds daily readings, selected Bible passages and personal dashboard widgets to your WordPress website. Choose your sources, shape the design and display readings with Gutenberg, shortcodes, Elementor or Bricks. Website features also work in Multisite, with an additional Network Admin reading view.
 
@@ -126,7 +126,7 @@ Deactivation preserves texts and settings. Uninstallation clears temporary cache
 
 Updates come directly from the [DECKERWEB repository on GitHub](https://github.com/deckerweb/daily-scripture/releases) and appear in the **regular WordPress plugin update system** while Daily Scripture is active. Update through Plugins or Dashboard → Updates as usual; no additional updater plugin is needed. Automatic updates remain your choice.
 
-The [English guide](https://github.com/deckerweb/daily-scripture/wiki/English), [German guide](https://github.com/deckerweb/daily-scripture/wiki/Deutsch) and themed FAQs explain settings, sources and common problems. A [local copy](English.md) is included in the plugin. The admin footer links to the documentation and opens the changelog in a dialog. Cached update checks can delay a new offer by up to 30 minutes; a manual ZIP update is also available.
+The [English guide](https://github.com/deckerweb/daily-scripture/wiki/English), [German guide](https://github.com/deckerweb/daily-scripture/wiki/Deutsch) and themed FAQs explain settings, sources and common problems. A [local copy](English) is included in the plugin. The admin footer links to the documentation and opens the changelog in a dialog. Cached update checks can delay a new offer by up to 30 minutes; a manual ZIP update is also available.
 
 <a name="license"></a>
 
@@ -160,9 +160,7 @@ This software license does not cover downloaded Bible texts or annual packages. 
 
 ## Changelog
 
-[Complete changelog](Changelog-English.md)
-
-[Publishing and checking updates](Development-English.md)
+[Complete changelog](Changelog-English)
 
 ## Dashboard readings and color picker
 

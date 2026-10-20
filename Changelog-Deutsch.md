@@ -1,6 +1,6 @@
 # Vollständiger Änderungsverlauf
 
-[ Deutsch ](Deutsch.md) · [ English ](Changelog-English.md)
+[ Deutsch ](Deutsch) · [ English ](Changelog-English)
 
 ### 1.1.0
 

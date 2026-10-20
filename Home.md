@@ -14,9 +14,9 @@ Wähle deine Sprache für Einrichtung, Tagesverse, Bibelstellen, Gestaltung, Edi
 
 | English | Deutsch |
 | --- | --- |
-| [User guide](English.md) | [Anleitung](Deutsch.md) |
-| [Answers by topic](FAQ-English.md) | [Antworten nach Themen](FAQ-Deutsch.md) |
-| [Complete changelog](Changelog-English.md) | [Vollständiger Änderungsverlauf](Changelog-Deutsch.md) |
+| [User guide](English) | [Anleitung](Deutsch) |
+| [Answers by topic](FAQ-English) | [Antworten nach Themen](FAQ-Deutsch) |
+| [Complete changelog](Changelog-English) | [Vollständiger Änderungsverlauf](Changelog-Deutsch) |
 
 [Download / Releases](https://github.com/deckerweb/daily-scripture/releases/latest) · [Questions / Fragen](https://github.com/deckerweb/daily-scripture/issues)
 

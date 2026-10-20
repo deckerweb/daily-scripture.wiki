@@ -1,6 +1,6 @@
 # FAQ by topic
 
-[English](English.md) · [Deutsch](FAQ-Deutsch.md) · [Home](Home.md)
+[English](English) · [Deutsch](FAQ-Deutsch) · [Home](Home)
 
 Daily Scripture adds daily readings, selected Bible passages and personal dashboard widgets to your WordPress website. Choose your sources, shape the design and display readings with Gutenberg, shortcodes, Elementor or Bricks. Website features also work in Multisite, with an additional Network Admin reading view.
 

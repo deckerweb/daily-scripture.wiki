@@ -1,6 +1,6 @@
 # Fragen nach Themen
 
-[Deutsch](Deutsch.md) · [English](FAQ-English.md) · [Home](Home.md)
+[Deutsch](Deutsch) · [English](FAQ-English) · [Home](Home)
 
 Daily Scripture ergänzt deine WordPress-Website um tägliche Lesungen, ausgewählte Bibelstellen und persönliche Dashboard-Widgets. Wähle deine Quellen, gestalte die Ausgabe und zeige Lesungen mit Gutenberg, Shortcodes, Elementor oder Bricks an. Die Website-Funktionen sind auch in Multisite nutzbar, ergänzt um eine Leseansicht im Network Admin.
 
