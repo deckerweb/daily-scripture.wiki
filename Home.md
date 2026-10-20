@@ -1,6 +1,6 @@
 # Daily Scripture · Documentation / Dokumentation
 
-![Daily Scripture banner](../assets-github/banner-en-1280x640.png)
+![Daily Scripture banner](https://raw.githubusercontent.com/deckerweb/daily-scripture/main/assets-github/banner-en-1280x640.png)
 
 **Words to brighten your day. · Worte, die den Tag erhellen.**
 
