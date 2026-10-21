@@ -1,4 +1,4 @@
-# Anleitung · Daily Scripture 1.1.0
+# Anleitung · Daily Scripture 1.1.1
 
 [English](English) · [Home](Home)
 
@@ -184,7 +184,7 @@ Das Network-Admin-Widget verwendet eine persönlich gewählte aktive Website des
 Farben wählst du über den modernen WordPress-Farbwähler in einem WordPress-Modal; direkte Hex-Eingabe und geerbte Textfarben bleiben möglich. Änderungen werden erst mit dem Speichern der Einstellungen wirksam.
 
 
-Falls ein älterer Library-Katalog die Karte bei der ersten Netzwerkaktivierung noch sperrt, öffne **Network Admin → Plugins → Daily Scripture → Netzwerkweit aktivieren**. Dabei übernimmt die neue Library. Hosts mit Library 1.0.0 bieten die Aktivierung direkt im Katalog an.
+Falls ein älterer Library-Katalog die Karte bei der ersten Netzwerkaktivierung noch sperrt, öffne **Network Admin → Plugins → Daily Scripture → Netzwerkweit aktivieren**. Dabei übernimmt die neue Library. Hosts mit Library 1.1.0 bieten die Aktivierung direkt im Katalog an.
 
 
 ## Losungen-Download und Zertifikatsfehler
