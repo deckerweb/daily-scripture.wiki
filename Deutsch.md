@@ -15,9 +15,9 @@ Von der ersten Lesung bis zur passenden Gestaltung: Nutze das Inhaltsverzeichnis
 - [Daten, Downloads und Jahreswechsel](#daten-downloads-und-jahreswechsel)
 - [Bibelbibliothek und Quellen](#bibelbibliothek-und-quellen)
 - [Sicherung und Deinstallation](#sicherung-und-deinstallation)
-- [Plugin-Updates über GitHub](#plugin-updates-ueber-github)
+- [Plugin-Updates über GitHub](#plugin-updates-über-github)
 - [Lizenz](#lizenz)
-- [Häufige Fragen](#faq)
+- [Häufige Fragen](#häufige-fragen)
 - [Changelog](#changelog)
 
 <a name="das-steckt-drin"></a>
@@ -145,7 +145,7 @@ Die [deutsche Anleitung](https://github.com/deckerweb/daily-scripture/wiki/Deuts
 
 ## Lizenz
 
-Copyright © 2026 David Decker – deckerweb. Der Plugin-Code steht unter **GPL-2.0-or-later**: Du darfst ihn unter den Bedingungen der GNU General Public License, Version 2 oder einer späteren Version, weitergeben und verändern. Er wird ohne Gewährleistung bereitgestellt. Den vollständigen Lizenztext findest du in [LICENSE](../LICENSE).
+Copyright © 2026 David Decker – deckerweb. Der Plugin-Code steht unter **GPL-2.0-or-later**: Du darfst ihn unter den Bedingungen der GNU General Public License, Version 2 oder einer späteren Version, weitergeben und verändern. Er wird ohne Gewährleistung bereitgestellt. Den vollständigen Lizenztext findest du in [LICENSE](https://github.com/deckerweb/daily-scripture/blob/main/LICENSE).
 
 Diese Softwarelizenz gilt nicht für heruntergeladene Bibeltexte oder Jahrespakete. Für diese gelten die oben aufgeführten Quellen- und Nutzungshinweise.
 

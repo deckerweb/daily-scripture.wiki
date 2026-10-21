@@ -132,7 +132,7 @@ The [English guide](https://github.com/deckerweb/daily-scripture/wiki/English), 
 
 ## License
 
-Copyright © 2026 David Decker – deckerweb. The plugin code is licensed under **GPL-2.0-or-later**: you may redistribute and modify it under the GNU General Public License, version 2 or any later version. It is distributed without warranty. See [LICENSE](../LICENSE) for the full license text.
+Copyright © 2026 David Decker – deckerweb. The plugin code is licensed under **GPL-2.0-or-later**: you may redistribute and modify it under the GNU General Public License, version 2 or any later version. It is distributed without warranty. See [LICENSE](https://github.com/deckerweb/daily-scripture/blob/main/LICENSE) for the full license text.
 
 This software license does not cover downloaded Bible texts or annual packages. Their source-specific permissions and attribution requirements are described above.
 
