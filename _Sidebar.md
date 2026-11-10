@@ -1,15 +1,24 @@
+[Daily Scripture](Home)
+
 ## English
 
-- [Home](Home)
 - [User guide](English)
-- [FAQ by topic](FAQ-English)
+- [Sources and annual packages](Annual-packages)
+- [Bible library and AO Lab daily verse](Bible-library-and-daily-verse)
+- [Multilingual pages](Multilingual-pages)
+- [Dashboard and Multisite](Dashboard-and-Multisite)
+- [Design, editors and settings transfer](Design-and-editors)
+- [FAQ](FAQ-English)
 - [Changelog](Changelog-English)
-- [Help and security](https://github.com/deckerweb/daily-scripture/blob/main/SECURITY.md)
 
 ## Deutsch
 
-- [Startseite](Home)
 - [Anleitung](Deutsch)
-- [Fragen nach Themen](FAQ-Deutsch)
+- [Quellen und Jahrespakete](Jahrespakete)
+- [Bibelbibliothek und AO-Lab-Tagesvers](Bibelbibliothek-und-Tagesvers)
+- [Mehrsprachige Seiten](Mehrsprachige-Seiten)
+- [Dashboard und Multisite](Dashboard-und-Multisite)
+- [Gestaltung, Editoren und Einstellungsübertragung](Gestaltung-und-Editoren)
+- [FAQ](FAQ-Deutsch)
 - [Änderungsverlauf](Changelog-Deutsch)
-- [Hilfe und Sicherheit](https://github.com/deckerweb/daily-scripture/blob/main/SECURITY-de.md)
+

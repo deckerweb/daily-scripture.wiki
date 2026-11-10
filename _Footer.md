@@ -1,6 +1,6 @@
 **Daily Scripture · Documentation / Dokumentation**
 
-[Wiki home / Wiki-Startseite](Home) · [Repository](https://github.com/deckerweb/daily-scripture) · [Downloads & Releases](https://github.com/deckerweb/daily-scripture/releases)
+[Website](https://deckerwebplugins.com/en/plugins/daily-scripture/) · [Wiki home / Wiki-Startseite](Home) · [Repository](https://github.com/deckerweb/daily-scripture) · [Downloads & Releases](https://github.com/deckerweb/daily-scripture/releases)
 
 [Help & bugs / Hilfe & Fehler](https://github.com/deckerweb/daily-scripture/issues) · [Discussions / Austausch](https://github.com/deckerweb/daily-scripture/discussions) · [Security / Sicherheit](https://github.com/deckerweb/daily-scripture/blob/main/SECURITY.md)
 
